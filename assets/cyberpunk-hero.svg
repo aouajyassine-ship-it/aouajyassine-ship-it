@@ -1,0 +1,434 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Yassine Aouaj — Web Developer and Programmer — Morocco</title>
+  <desc id="desc">Premium cyberpunk banner: a neon night city in purple and cyan, a perspective light grid, a glitched developer identity, and a Morocco location badge.</desc>
+
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#080812"/>
+      <stop offset="0.5" stop-color="#0a0716"/>
+      <stop offset="0.8" stop-color="#130d24"/>
+      <stop offset="1" stop-color="#080812"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d091b"/>
+      <stop offset="0.55" stop-color="#080812"/>
+      <stop offset="1" stop-color="#100a20"/>
+    </linearGradient>
+    <linearGradient id="nameFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#e5e7eb"/>
+      <stop offset="0.82" stop-color="#d8ccff"/>
+      <stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff2d95" stop-opacity="0.9"/>
+      <stop offset="0.42" stop-color="#a855f7" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#00f5ff" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="edgeSoft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.7"/>
+      <stop offset="0.6" stop-color="#3b2560" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#00f5ff" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="leftFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#080812" stop-opacity="0.99"/>
+      <stop offset="0.42" stop-color="#080812" stop-opacity="0.94"/>
+      <stop offset="0.68" stop-color="#080812" stop-opacity="0.56"/>
+      <stop offset="1" stop-color="#080812" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bottomFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#080812" stop-opacity="0"/>
+      <stop offset="1" stop-color="#080812" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00f5ff" stop-opacity="0"/>
+      <stop offset="0.55" stop-color="#00f5ff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="towerFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1030"/>
+      <stop offset="0.5" stop-color="#0d091a"/>
+      <stop offset="1" stop-color="#080611"/>
+    </linearGradient>
+    <linearGradient id="horizon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff2d95" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#a855f7" stop-opacity="0.65"/>
+      <stop offset="0.66" stop-color="#00f5ff" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#00f5ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00f5ff" stop-opacity="0"/>
+      <stop offset="0.42" stop-color="#00f5ff" stop-opacity="0.7"/>
+      <stop offset="0.7" stop-color="#a855f7" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ff2d95" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="badgeFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#130d24"/>
+      <stop offset="0.7" stop-color="#0b0817"/>
+      <stop offset="1" stop-color="#120c21"/>
+    </linearGradient>
+    <radialGradient id="purpleHaze" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.3"/>
+      <stop offset="0.5" stop-color="#a855f7" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanHaze" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00f5ff" stop-opacity="0.2"/>
+      <stop offset="0.55" stop-color="#00f5ff" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#00f5ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pinkHaze" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff2d95" stop-opacity="0.17"/>
+      <stop offset="0.55" stop-color="#ff2d95" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#ff2d95" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coreGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00f5ff" stop-opacity="0.34"/>
+      <stop offset="0.5" stop-color="#a855f7" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#130d24" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="microGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0 H 0 V 30" fill="none" stroke="#a855f7" stroke-opacity="0.045"/>
+    </pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#00f5ff" opacity="0.045"/>
+    </pattern>
+    <pattern id="winCyan" width="17" height="19" patternUnits="userSpaceOnUse">
+      <rect x="3" y="3" width="3" height="4" fill="#00f5ff" opacity="0.56"/>
+      <rect x="11" y="11" width="2" height="3" fill="#00f5ff" opacity="0.24"/>
+    </pattern>
+    <pattern id="winPink" width="21" height="23" patternUnits="userSpaceOnUse">
+      <rect x="3" y="4" width="3" height="4" fill="#ff2d95" opacity="0.52"/>
+      <rect x="13" y="13" width="2" height="3" fill="#ff2d95" opacity="0.22"/>
+    </pattern>
+    <pattern id="winMix" width="19" height="21" patternUnits="userSpaceOnUse">
+      <rect x="2" y="3" width="3" height="4" fill="#a855f7" opacity="0.58"/>
+      <rect x="11" y="12" width="2" height="3" fill="#00f5ff" opacity="0.36"/>
+    </pattern>
+    <pattern id="rain" width="46" height="46" patternUnits="userSpaceOnUse" patternTransform="rotate(14)">
+      <line x1="0" y1="0" x2="0" y2="13" stroke="#a855f7" stroke-opacity="0.14" stroke-width="0.8"/>
+      <line x1="23" y1="16" x2="23" y2="38" stroke="#00f5ff" stroke-opacity="0.08" stroke-width="0.7"/>
+    </pattern>
+
+    <filter id="blurXs" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="1.3"/>
+    </filter>
+    <filter id="blurSm" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <filter id="blurMd" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <filter id="blurLg" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+
+    <clipPath id="frameClip">
+      <path d="M30 10 H 1148 L 1190 52 V 468 L 1148 510 H 52 L 10 468 V 52 Z"/>
+    </clipPath>
+    <clipPath id="nameSliceA">
+      <rect x="60" y="132" width="520" height="8"/>
+      <rect x="60" y="188" width="520" height="5"/>
+    </clipPath>
+    <clipPath id="nameSliceB">
+      <rect x="60" y="150" width="520" height="4"/>
+      <rect x="60" y="208" width="520" height="7"/>
+    </clipPath>
+    <clipPath id="badgeClip">
+      <path d="M64 378 H 284 L 298 392 V 418 L 284 432 H 64 L 50 418 V 392 Z"/>
+    </clipPath>
+
+    <style><![CDATA[
+      .glitchA { animation: glitchA 10s steps(1, end) infinite; }
+      .glitchB { animation: glitchB 10s steps(1, end) infinite; }
+      .cursor { animation: cursor 1.15s steps(1, end) infinite; }
+      .pulse { animation: pulse 4.6s ease-in-out infinite; }
+      .flicker { animation: flicker 8s ease-in-out infinite; }
+      .beamPulse { animation: beamPulse 7s ease-in-out infinite; }
+      @keyframes glitchA {
+        0%, 91%, 100% { transform: translate(0, 0); opacity: 0; }
+        92% { transform: translate(5px, -1px); opacity: 0.55; }
+        93% { transform: translate(-3px, 1px); opacity: 0.38; }
+        94% { transform: translate(2px, 0); opacity: 0.46; }
+        95% { transform: translate(0, 0); opacity: 0; }
+      }
+      @keyframes glitchB {
+        0%, 91%, 100% { transform: translate(0, 0); opacity: 0; }
+        92% { transform: translate(-5px, 1px); opacity: 0.48; }
+        93% { transform: translate(3px, -1px); opacity: 0.32; }
+        94% { transform: translate(-2px, 0); opacity: 0.42; }
+        95% { transform: translate(0, 0); opacity: 0; }
+      }
+      @keyframes cursor { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      @keyframes flicker {
+        0%, 86%, 100% { opacity: 0.88; }
+        87% { opacity: 0.3; }
+        88% { opacity: 1; }
+        89% { opacity: 0.5; }
+        90% { opacity: 0.95; }
+      }
+      @keyframes beamPulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 0.95; } }
+      @media (prefers-reduced-motion: reduce) {
+        .glitchA, .glitchB, .cursor, .pulse, .flicker, .beamPulse { animation: none; }
+      }
+    ]]></style>
+  </defs>
+
+  <rect width="1200" height="520" fill="#080812"/>
+  <g clip-path="url(#frameClip)">
+    <rect width="1200" height="520" fill="url(#sky)"/>
+    <rect width="1200" height="520" fill="url(#microGrid)"/>
+
+    <!-- Atmosphere -->
+    <ellipse cx="955" cy="255" rx="360" ry="210" fill="url(#purpleHaze)"/>
+    <ellipse cx="700" cy="360" rx="340" ry="150" fill="url(#cyanHaze)"/>
+    <ellipse cx="1120" cy="330" rx="220" ry="130" fill="url(#pinkHaze)"/>
+    <rect x="520" y="40" width="680" height="340" fill="url(#rain)" opacity="0.7"/>
+
+    <!-- Stars -->
+    <g fill="#e5e7eb">
+      <circle cx="594" cy="76" r="1" opacity="0.4"/>
+      <circle cx="688" cy="47" r="0.8" opacity="0.3"/>
+      <circle cx="748" cy="96" r="1.1" opacity="0.42"/>
+      <circle cx="826" cy="62" r="0.7" opacity="0.32"/>
+      <circle cx="892" cy="43" r="0.9" opacity="0.4"/>
+      <circle cx="1042" cy="78" r="0.8" opacity="0.34"/>
+      <circle cx="1118" cy="50" r="1" opacity="0.4"/>
+      <circle cx="1162" cy="112" r="0.7" opacity="0.28"/>
+      <circle cx="558" cy="118" r="0.7" opacity="0.26"/>
+      <circle cx="962" cy="38" r="0.8" opacity="0.3"/>
+    </g>
+    <g fill="#00f5ff">
+      <circle cx="642" cy="112" r="1.1" opacity="0.5"/>
+      <circle cx="806" cy="72" r="0.9" opacity="0.42"/>
+      <circle cx="1088" cy="58" r="1" opacity="0.42"/>
+      <circle cx="1146" cy="142" r="0.8" opacity="0.34"/>
+    </g>
+    <g fill="#ff2d95">
+      <circle cx="716" cy="58" r="0.9" opacity="0.38"/>
+      <circle cx="872" cy="102" r="0.8" opacity="0.34"/>
+      <circle cx="1002" cy="52" r="1" opacity="0.4"/>
+    </g>
+
+    <!-- Central light shaft -->
+    <rect x="952" y="54" width="114" height="318" fill="url(#beam)" class="beamPulse"/>
+    <line x1="1009" y1="54" x2="1009" y2="372" stroke="#00f5ff" stroke-opacity="0.18" stroke-width="0.8"/>
+
+    <!-- Distant skyline -->
+    <g fill="#0b0817" stroke="#24183d" stroke-width="0.7" opacity="0.9">
+      <path d="M542 370 V 258 H 574 V 226 H 590 V 370 Z"/>
+      <path d="M592 370 V 244 H 626 V 276 H 648 V 370 Z"/>
+      <path d="M652 370 V 218 H 684 V 246 H 704 V 370 Z"/>
+      <path d="M710 370 V 278 H 744 V 238 H 766 V 370 Z"/>
+      <path d="M772 370 V 202 H 802 V 232 H 824 V 370 Z"/>
+      <path d="M1040 370 V 232 H 1072 V 196 H 1096 V 370 Z"/>
+      <path d="M1104 370 V 262 H 1136 V 222 H 1156 V 370 Z"/>
+      <path d="M1162 370 V 284 H 1200 V 370 Z"/>
+    </g>
+    <g opacity="0.5">
+      <path d="M548 268 V 360 H 568 V 268 Z" fill="url(#winCyan)"/>
+      <path d="M598 254 V 360 H 620 V 254 Z" fill="url(#winPink)"/>
+      <path d="M658 228 V 360 H 678 V 228 Z" fill="url(#winMix)"/>
+      <path d="M716 288 V 360 H 738 V 288 Z" fill="url(#winCyan)"/>
+      <path d="M778 212 V 360 H 796 V 212 Z" fill="url(#winPink)"/>
+      <path d="M1046 242 V 360 H 1066 V 242 Z" fill="url(#winMix)"/>
+      <path d="M1110 272 V 360 H 1130 V 272 Z" fill="url(#winCyan)"/>
+    </g>
+
+    <!-- Mid skyline -->
+    <g fill="#0e0a1c" stroke="#2a1b48" stroke-width="0.9">
+      <path d="M610 370 V 286 H 648 V 254 H 676 V 370 Z"/>
+      <path d="M684 370 V 270 H 716 V 300 H 734 V 370 Z"/>
+      <path d="M742 370 V 250 H 780 V 282 H 800 V 370 Z"/>
+      <path d="M808 370 V 296 H 846 V 262 H 866 V 370 Z"/>
+      <path d="M1068 370 V 286 H 1104 V 252 H 1128 V 370 Z"/>
+      <path d="M1136 370 V 306 H 1168 V 276 H 1190 V 370 Z"/>
+    </g>
+    <g opacity="0.72">
+      <path d="M618 296 V 360 H 640 V 296 Z" fill="url(#winPink)"/>
+      <path d="M690 280 V 360 H 710 V 280 Z" fill="url(#winCyan)"/>
+      <path d="M748 260 V 360 H 772 V 260 Z" fill="url(#winMix)"/>
+      <path d="M816 306 V 360 H 838 V 306 Z" fill="url(#winCyan)"/>
+      <path d="M1076 296 V 360 H 1096 V 296 Z" fill="url(#winMix)"/>
+      <path d="M1144 316 V 360 H 1162 V 316 Z" fill="url(#winPink)"/>
+    </g>
+
+    <!-- Central megastructure -->
+    <g>
+      <path d="M954 370 V 176 L 970 158 H 1050 L 1066 176 V 370 Z" fill="url(#towerFace)" stroke="#3a2260" stroke-width="1"/>
+      <path d="M978 158 V 98 H 1042 V 158" fill="#0b0817" stroke="#3a2260" stroke-width="0.8"/>
+      <path d="M990 98 V 66 H 1030 V 98" fill="#0b0817" stroke="#2a1b48" stroke-width="0.7"/>
+      <line x1="1010" y1="66" x2="1010" y2="42" stroke="#00f5ff" stroke-width="1" opacity="0.8"/>
+      <circle cx="1010" cy="40" r="2.6" fill="#ff2d95" class="pulse" filter="url(#blurXs)"/>
+      <circle cx="1010" cy="40" r="1.4" fill="#ff2d95"/>
+      <g fill="#080611" stroke="#2a1b48" stroke-width="0.6">
+        <rect x="986" y="70" width="11" height="16"/>
+        <rect x="1004" y="70" width="11" height="16"/>
+        <rect x="1022" y="70" width="11" height="16"/>
+      </g>
+      <path d="M961 186 H 1059 V 370 H 961 Z" fill="url(#winCyan)" opacity="0.26"/>
+      <path d="M968 198 H 980 V 356 H 968 Z" fill="url(#winPink)"/>
+      <path d="M1038 206 H 1052 V 356 H 1038 Z" fill="url(#winMix)"/>
+      <rect x="984" y="178" width="52" height="7" fill="#130d24" stroke="#00f5ff" stroke-opacity="0.4" stroke-width="0.7"/>
+      <text x="1010" y="183.5" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="5.5" letter-spacing="1.2" fill="#00f5ff" opacity="0.9">AOUAJ_CORE</text>
+      <g stroke-linecap="round">
+        <line x1="960" y1="224" x2="1060" y2="224" stroke="#a855f7" stroke-opacity="0.35" stroke-width="0.7"/>
+        <line x1="960" y1="252" x2="1060" y2="252" stroke="#00f5ff" stroke-opacity="0.2" stroke-width="0.7"/>
+        <line x1="960" y1="306" x2="1060" y2="306" stroke="#ff2d95" stroke-opacity="0.22" stroke-width="0.7"/>
+      </g>
+      <g fill="#00f5ff">
+        <rect x="1006" y="222" width="8" height="2" opacity="0.8" filter="url(#blurXs)"/>
+        <rect x="1006" y="222" width="8" height="2"/>
+        <rect x="1006" y="250" width="5" height="2" opacity="0.7"/>
+      </g>
+      <g fill="#ff2d95">
+        <rect x="1038" y="304" width="12" height="2" opacity="0.8" filter="url(#blurXs)"/>
+        <rect x="1038" y="304" width="12" height="2"/>
+      </g>
+    </g>
+
+    <!-- Side towers -->
+    <g fill="#0a0715" stroke="#24183d" stroke-width="0.9">
+      <path d="M872 370 V 226 L 886 212 H 928 L 940 226 V 370 Z"/>
+      <path d="M1072 370 V 210 L 1086 198 H 1118 V 370 Z"/>
+      <path d="M1100 370 V 246 H 1148 V 370 Z"/>
+    </g>
+    <g opacity="0.56">
+      <path d="M880 236 V 360 H 892 V 236 Z" fill="url(#winCyan)"/>
+      <path d="M906 230 V 360 H 922 V 230 Z" fill="url(#winPink)"/>
+      <path d="M1080 218 V 360 H 1092 V 218 Z" fill="url(#winMix)"/>
+      <path d="M1108 256 V 360 H 1138 V 256 Z" fill="url(#winCyan)"/>
+    </g>
+    <rect x="898" y="262" width="28" height="24" fill="#120b22" stroke="#ff2d95" stroke-opacity="0.7"/>
+    <text x="912" y="278" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="5" letter-spacing="0.8" fill="#ff2d95">NODE</text>
+    <rect x="1126" y="278" width="34" height="18" fill="#0c0817" stroke="#00f5ff" stroke-opacity="0.6"/>
+    <path d="M1132 288 H 1154 M 1132 284 H 1146" stroke="#00f5ff" stroke-width="1" opacity="0.6"/>
+
+    <!-- Skybridge / maglev rail -->
+    <path d="M560 330 H 1200" stroke="url(#rail)" stroke-width="2"/>
+    <path d="M600 330 H 1200" stroke="#00f5ff" stroke-opacity="0.08" stroke-width="8" filter="url(#blurSm)"/>
+    <g fill="#130d24" stroke="#2a1b48" stroke-width="0.7">
+      <rect x="596" y="314" width="74" height="16" rx="3"/>
+      <rect x="674" y="316" width="48" height="14" rx="3"/>
+      <rect x="838" y="314" width="92" height="16" rx="3"/>
+    </g>
+    <g fill="#00f5ff" opacity="0.8">
+      <rect x="602" y="320" width="18" height="2"/>
+      <rect x="628" y="320" width="8" height="2"/>
+      <rect x="844" y="320" width="26" height="2"/>
+      <rect x="878" y="320" width="10" height="2"/>
+    </g>
+    <g stroke="#00f5ff" stroke-opacity="0.28" stroke-width="0.8">
+      <path d="M780 330 V 370"/>
+      <path d="M900 330 V 370"/>
+      <path d="M1040 330 V 370"/>
+      <path d="M1160 330 V 370"/>
+    </g>
+
+    <!-- Ground -->
+    <rect y="370" width="1200" height="150" fill="#06050d"/>
+    <ellipse cx="880" cy="374" rx="360" ry="28" fill="url(#coreGlow)" opacity="0.7"/>
+    <line x1="0" y1="370" x2="1200" y2="370" stroke="url(#horizon)" stroke-width="1.3"/>
+    <g stroke="#00f5ff" stroke-opacity="0.12" stroke-width="0.75">
+      <path d="M884 370 L 560 520 M 884 370 L 660 520 M 884 370 L 760 520 M 884 370 L 860 520 M 884 370 L 960 520 M 884 370 L 1060 520 M 884 370 L 1160 520 M 884 370 L 1260 520"/>
+      <path d="M884 370 L 120 520 M 884 370 L 20 520"/>
+      <path d="M0 384 H 1200 M 0 400 H 1200 M 0 422 H 1200 M 0 450 H 1200 M 0 486 H 1200"/>
+    </g>
+    <g stroke="#a855f7" stroke-opacity="0.1" stroke-width="0.6">
+      <path d="M0 376 H 1200"/>
+      <path d="M0 392 H 1200"/>
+      <path d="M0 412 H 1200"/>
+      <path d="M0 438 H 1200"/>
+      <path d="M0 470 H 1200"/>
+    </g>
+
+    <!-- Text protection -->
+    <rect width="860" height="520" fill="url(#leftFade)"/>
+    <rect y="300" width="1200" height="220" fill="url(#bottomFade)"/>
+
+    <!-- Frame + top bar -->
+    <rect width="1200" height="520" fill="url(#scan)" opacity="0.7"/>
+    <path d="M30 10 H 1148 L 1190 52 V 468 L 1148 510 H 52 L 10 468 V 52 Z" fill="none" stroke="url(#edge)" stroke-width="1.4"/>
+    <path d="M35 17 H 1145 L 1182 54 V 464 L 1145 503 H 55 L 18 464 V 54 Z" fill="none" stroke="#a855f7" stroke-opacity="0.1"/>
+    <line x1="10" y1="62" x2="1190" y2="62" stroke="#2a1b48"/>
+    <line x1="10" y1="62" x2="460" y2="62" stroke="url(#edge)" stroke-opacity="0.28"/>
+
+    <!-- Corner brackets -->
+    <g fill="none" stroke-linecap="square">
+      <path d="M30 34 V 18 H 54" stroke="#a855f7" stroke-width="1.6"/>
+      <path d="M1146 18 H 1170 V 42" stroke="#00f5ff" stroke-width="1.4"/>
+      <path d="M30 486 V 502 H 54" stroke="#00f5ff" stroke-width="1.3"/>
+      <path d="M1146 502 H 1170 V 478" stroke="#a855f7" stroke-width="1.3"/>
+    </g>
+
+    <!-- Top HUD -->
+    <g font-family="Consolas, 'Courier New', monospace">
+      <circle cx="40" cy="37" r="3" fill="#00f5ff"/>
+      <circle cx="40" cy="37" r="6" fill="none" stroke="#00f5ff" stroke-opacity="0.35"/>
+      <text x="54" y="41" font-size="9" letter-spacing="2.1" fill="#e5e7eb">YASSINE_AOUAJ</text>
+      <text x="170" y="41" font-size="8" letter-spacing="1.8" fill="#665181">// PERSONAL_NODE_01</text>
+      <line x1="330" y1="28" x2="330" y2="46" stroke="#2a1b48"/>
+      <text x="344" y="41" font-size="8" letter-spacing="1.8" fill="#665181">NIGHT_CITY_GRID</text>
+      <text x="1176" y="32" text-anchor="end" font-size="7.5" letter-spacing="1.8" fill="#665181">31.7917 N / 7.0926 W</text>
+      <text x="1176" y="46" text-anchor="end" font-size="7.5" letter-spacing="1.8" fill="#ff2d95">LINK // ENCRYPTED</text>
+    </g>
+
+    <!-- Vertical rail -->
+    <g transform="translate(1172 290) rotate(-90)" font-family="Consolas, 'Courier New', monospace">
+      <text text-anchor="middle" font-size="7.5" letter-spacing="3" fill="#665181">NIGHT_CITY // SECTOR_MA // 2026</text>
+      <line x1="-128" y1="0" x2="-88" y2="0" stroke="#a855f7" stroke-opacity="0.4"/>
+      <line x1="90" y1="0" x2="124" y2="0" stroke="#00f5ff" stroke-opacity="0.32"/>
+    </g>
+
+    <!-- Identity -->
+    <g font-family="Consolas, 'Courier New', monospace">
+      <text x="64" y="112" font-size="9" letter-spacing="2.6" fill="#a855f7">[ IDENTITY_MODULE // ACCESS_GRANTED ]</text>
+      <line x1="64" y1="124" x2="306" y2="124" stroke="url(#edge)" stroke-opacity="0.55"/>
+    </g>
+
+    <!-- Glitch layers -->
+    <g clip-path="url(#nameSliceA)" class="glitchA" aria-hidden="true">
+      <text x="64" y="202" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="86" font-weight="800" letter-spacing="4" fill="#00f5ff">YASSINE AOUAJ</text>
+    </g>
+    <g clip-path="url(#nameSliceB)" class="glitchB" aria-hidden="true">
+      <text x="64" y="202" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="86" font-weight="800" letter-spacing="4" fill="#ff2d95">YASSINE AOUAJ</text>
+    </g>
+
+    <!-- Name -->
+    <text x="64" y="202" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="86" font-weight="800" letter-spacing="4" fill="url(#nameFill)">YASSINE AOUAJ</text>
+
+    <!-- Role -->
+    <g font-family="Consolas, 'Courier New', monospace">
+      <rect x="64" y="232" width="4" height="23" fill="#00f5ff" filter="url(#blurXs)"/>
+      <rect x="64" y="232" width="4" height="23" fill="#00f5ff"/>
+      <text x="82" y="250" font-size="20" font-weight="700" letter-spacing="4.2" fill="#00f5ff">WEB DEVELOPER &amp; PROGRAMMER</text>
+      <text x="64" y="278" font-size="9.5" letter-spacing="2.4" fill="#7c6aa8">CLEAN CODE / SHARP INTERFACES / CREATIVE SYSTEMS</text>
+    </g>
+
+    <!-- Location badge -->
+    <g>
+      <path d="M64 378 H 284 L 298 392 V 418 L 284 432 H 64 L 50 418 V 392 Z" fill="url(#badgeFill)" stroke="url(#edgeSoft)" stroke-width="1"/>
+      <path d="M59 382 H 282" stroke="#00f5ff" stroke-opacity="0.18"/>
+      <path d="M74 394 C 69 394 65 398 65 403 C 65 410 74 418 74 418 C 74 418 83 410 83 403 C 83 398 79 394 74 394 Z" fill="none" stroke="#00f5ff" stroke-width="1.4" stroke-linejoin="round"/>
+      <circle cx="74" cy="403" r="2.6" fill="#ff2d95"/>
+      <text x="96" y="410" font-family="Consolas, 'Courier New', monospace" font-size="12.5" font-weight="700" letter-spacing="3.4" fill="#e5e7eb">MOROCCO</text>
+      <line x1="212" y1="390" x2="212" y2="420" stroke="#a855f7" stroke-opacity="0.3"/>
+      <text x="226" y="404" font-family="Consolas, 'Courier New', monospace" font-size="7.5" letter-spacing="1.3" fill="#a855f7">31.79 N</text>
+      <text x="226" y="415" font-family="Consolas, 'Courier New', monospace" font-size="7" letter-spacing="1.1" fill="#665181">7.09 W</text>
+      <line x1="318" y1="400" x2="354" y2="400" stroke="#2a1b48"/>
+      <text x="366" y="404" font-family="Consolas, 'Courier New', monospace" font-size="7.5" letter-spacing="1.7" fill="#665181">WEB / SOFTWARE / CREATIVE</text>
+    </g>
+
+    <!-- Bottom console -->
+    <g font-family="Consolas, 'Courier New', monospace">
+      <line x1="10" y1="464" x2="1190" y2="464" stroke="#2a1b48"/>
+      <text x="64" y="492" font-size="10.5" fill="#a855f7">root@yassine:~$</text>
+      <text x="200" y="492" font-size="10.5" fill="#e5e7eb">./initialize_profile --location=morocco</text>
+      <rect class="cursor" x="502" y="482" width="7" height="12" fill="#00f5ff"/>
+      <circle cx="1048" cy="488" r="3" fill="#00f5ff" class="flicker"/>
+      <text x="1060" y="492" font-size="8.5" letter-spacing="2" fill="#00f5ff">LINK: ESTABLISHED</text>
+    </g>
+  </g>
+</svg>

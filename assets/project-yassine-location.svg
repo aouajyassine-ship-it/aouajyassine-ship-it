@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+  <title id="title">Project 01 — Yassine Location</title>
+  <desc id="desc">CAR RENTAL MANAGEMENT. A car rental management application built with PHP and MySQL. Technologies: PHP, MySQL. Source code is not public.</desc>
+  <defs>
+    <linearGradient id="body01" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e0a1b"/>
+      <stop offset="0.52" stop-color="#090711"/>
+      <stop offset="1" stop-color="#120c21"/>
+    </linearGradient>
+    <linearGradient id="edge01" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00F5FF" stop-opacity="0.8"/>
+      <stop offset="0.48" stop-color="#00F5FF" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#A855F7" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="title01" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.62" stop-color="#E5E7EB"/>
+      <stop offset="1" stop-color="#00F5FF"/>
+    </linearGradient>
+    <linearGradient id="art01" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00F5FF" stop-opacity="0.2"/>
+      <stop offset="0.55" stop-color="#A855F7" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#080812" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo01" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00F5FF" stop-opacity="0.2"/>
+      <stop offset="0.6" stop-color="#A855F7" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#080812" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid01" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0 H 0 V 24" fill="none" stroke="#00F5FF" stroke-opacity="0.04"/>
+    </pattern>
+    <pattern id="scan01" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#00F5FF" opacity="0.03"/>
+    </pattern>
+    <filter id="glow01" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="2.4"/>
+    </filter>
+    <clipPath id="clip01">
+      <path d="M20 6 H 620 L 634 20 V 280 L 620 294 H 20 L 6 280 V 20 Z"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip01)">
+    <rect width="640" height="300" fill="#080812"/>
+    <rect width="640" height="300" fill="url(#body01)"/>
+    <rect width="640" height="300" fill="url(#grid01)"/>
+    <rect width="640" height="300" fill="url(#scan01)"/>
+    <rect x="0" y="0" width="640" height="36" fill="#0d091b" opacity="0.9"/>
+    <line x1="0" y1="36" x2="640" y2="36" stroke="#00F5FF" stroke-opacity="0.2"/>
+    <line x1="0" y1="0.5" x2="640" y2="0.5" stroke="#00F5FF" stroke-opacity="0.55"/>
+    <line x1="0" y1="299.5" x2="640" y2="299.5" stroke="#00F5FF" stroke-opacity="0.3"/>
+    <rect x="6" y="48" width="3" height="200" rx="1.5" fill="#00F5FF"/>
+    <rect x="6" y="48" width="3" height="200" rx="1.5" fill="#00F5FF" filter="url(#glow01)" opacity="0.6"/>
+
+    <!-- right artwork -->
+    <rect x="470" y="52" width="142" height="188" fill="url(#art01)" stroke="#00F5FF" stroke-opacity="0.17"/>
+    <circle cx="541" cy="142" r="64" fill="url(#halo01)"/>
+    <circle cx="541" cy="142" r="52" fill="none" stroke="#00F5FF" stroke-opacity="0.16" stroke-dasharray="2 7"/>
+    <circle cx="541" cy="142" r="38" fill="none" stroke="#A855F7" stroke-opacity="0.22" stroke-dasharray="1 5"/>
+    <path d="M541 80 V 96 M 541 188 V 204 M 479 142 H 495 M 587 142 H 603" stroke="#00F5FF" stroke-opacity="0.36"/>
+    <path d="M541 107 L 573 126 V 158 L 541 177 L 509 158 V 126 Z" fill="#080812" stroke="#00F5FF" stroke-opacity="0.48"/>
+    <text x="541" y="152" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="1" fill="#00F5FF">01</text>
+    <text x="541" y="170" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="5.6" letter-spacing="1.4" fill="#665181">PROJECT_NODE</text>
+    <g stroke="#00F5FF" stroke-opacity="0.4" fill="none">
+      <path d="M486 66 H 502 M 580 66 H 596"/>
+      <path d="M486 226 H 502 M 580 226 H 596"/>
+    </g>
+    <g fill="#00F5FF">
+      <circle cx="486" cy="66" r="1.6"/>
+      <circle cx="596" cy="66" r="1.6" fill="#A855F7"/>
+      <circle cx="486" cy="226" r="1.6" fill="#A855F7"/>
+      <circle cx="596" cy="226" r="1.6"/>
+    </g>
+    <g fill="#00F5FF" opacity="0.35">
+      <rect x="486" y="190" width="3" height="12"/>
+      <rect x="492" y="184" width="2" height="18"/>
+      <rect x="497" y="194" width="2" height="8"/>
+      <rect x="502" y="187" width="3" height="15"/>
+    </g>
+    <text x="541" y="229" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="6" letter-spacing="1.4" fill="#5F4E82">PROJECT // DOSSIER</text>
+
+    <!-- meta -->
+    <g font-family="Consolas, 'Courier New', monospace">
+      <text x="36" y="24" font-size="8.5" letter-spacing="1.9" fill="#00F5FF">PROJECT_01</text>
+      <line x1="132" y1="16" x2="132" y2="28" stroke="#2A1D43"/>
+      <text x="146" y="24" font-size="7.5" letter-spacing="1.6" fill="#5F4E82">SYSTEM / PORTFOLIO</text>
+      <circle cx="562" cy="20" r="2.4" fill="#6B588D"/>
+      <text x="606" y="24" text-anchor="end" font-size="7.5" letter-spacing="1.7" fill="#6B588D">PRIVATE</text>
+    </g>
+
+    <!-- content -->
+    <text x="36" y="88" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="800" letter-spacing="0.6" fill="url(#title01)">Yassine Location</text>
+    <text x="36" y="108" font-family="Consolas, 'Courier New', monospace" font-size="8" letter-spacing="2.2" fill="#00F5FF">CAR RENTAL MANAGEMENT</text>
+    <line x1="36" y1="124" x2="444" y2="124" stroke="#00F5FF" stroke-opacity="0.22"/>
+    <line x1="36" y1="124" x2="120" y2="124" stroke="#00F5FF" stroke-opacity="0.75"/>
+
+    <text x="36" y="166" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#9E93B5">A car rental management application</text>
+      <text x="36" y="188" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#9E93B5">built with PHP and MySQL.</text>
+
+    <g transform="translate(36 214)">
+    <rect width="39.6" height="22" rx="2" fill="#0d091b" stroke="#00F5FF" stroke-opacity="0.3"/>
+    <rect width="2" height="22" rx="1" fill="#00F5FF" opacity="0.85"/>
+    <text x="11" y="15" font-family="Consolas, 'Courier New', monospace" font-size="9" letter-spacing="1.4" fill="#BBAAD8">PHP</text>
+  </g>
+    <g transform="translate(84.6 214)">
+    <rect width="54.0" height="22" rx="2" fill="#0d091b" stroke="#00F5FF" stroke-opacity="0.3"/>
+    <rect width="2" height="22" rx="1" fill="#00F5FF" opacity="0.73"/>
+    <text x="11" y="15" font-family="Consolas, 'Courier New', monospace" font-size="9" letter-spacing="1.4" fill="#BBAAD8">MySQL</text>
+  </g>
+
+    <line x1="36" y1="253" x2="612" y2="253" stroke="#241A3B"/>
+    <g transform="translate(36 263)">
+      <path d="M2 4 V 2.5 A 2 2 0 0 1 6 2.5 V 4 M 1 4 H 7 V 8 H 1 Z" fill="none" stroke="#5F4E82" stroke-width="0.9"/>
+      <text x="14" y="8" font-family="Consolas, 'Courier New', monospace" font-size="8" letter-spacing="1.7" fill="#5F4E82">SOURCE // NOT PUBLIC</text>
+    </g>
+    <text x="612" y="271" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="7" letter-spacing="1.5" fill="#4F3E70">YASSINE AOUAJ // 01</text>
+  </g>
+
+  <path d="M20 6 H 620 L 634 20 V 280 L 620 294 H 20 L 6 280 V 20 Z" fill="none" stroke="url(#edge01)" stroke-width="1.2"/>
+  <g fill="none" stroke-linecap="square">
+    <path d="M20 24 V 14 H 32" stroke="#00F5FF" stroke-width="1.3"/>
+    <path d="M608 14 H 620 V 26" stroke="#A855F7" stroke-width="1.1"/>
+    <path d="M20 276 V 286 H 32" stroke="#A855F7" stroke-width="1.1"/>
+    <path d="M608 286 H 620 V 274" stroke="#00F5FF" stroke-width="1.1"/>
+  </g>
+</svg>

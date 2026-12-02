@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="88" viewBox="0 0 720 88" role="img" aria-labelledby="title desc">
+  <title id="title">05 — CONNECT</title>
+  <desc id="desc">Section header designed as a dark cyberpunk system rail in neon purple.</desc>
+  <defs>
+    <linearGradient id="panel05" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d091b"/>
+      <stop offset="0.6" stop-color="#090711"/>
+      <stop offset="1" stop-color="#120c22"/>
+    </linearGradient>
+    <linearGradient id="edge05" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A855F7" stop-opacity="0.8"/>
+      <stop offset="0.55" stop-color="#A855F7" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FF2D95" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="sheen05" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A855F7" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid05" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0 H 0 V 24" fill="none" stroke="#A855F7" stroke-opacity="0.05"/>
+    </pattern>
+    <filter id="glow05" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="2.6"/>
+    </filter>
+    <clipPath id="clip05">
+      <path d="M16 1 H 704 L 719 16 V 72 L 704 87 H 16 L 1 72 V 16 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip05)">
+    <rect width="720" height="88" fill="#080812"/>
+    <rect width="720" height="88" fill="url(#panel05)"/>
+    <rect width="720" height="88" fill="url(#grid05)"/>
+    <rect width="720" height="28" fill="url(#sheen05)"/>
+    <line x1="0" y1="0.5" x2="720" y2="0.5" stroke="#A855F7" stroke-opacity="0.5"/>
+    <line x1="0" y1="87.5" x2="720" y2="87.5" stroke="#A855F7" stroke-opacity="0.3"/>
+    <g stroke="#2a1d43" stroke-width="0.7" opacity="0.9">
+      <path d="M480 57 H 542 V 51 H 620"/>
+      <path d="M498 69 H 566"/>
+      <path d="M640 19 H 672 V 26"/>
+    </g>
+    <g fill="#A855F7" opacity="0.55">
+      <circle cx="480" cy="57" r="1.4"/>
+      <circle cx="542" cy="57" r="1.4"/>
+      <circle cx="620" cy="51" r="1.4"/>
+      <circle cx="566" cy="69" r="1.2"/>
+    </g>
+  </g>
+  <path d="M16 1 H 704 L 719 16 V 72 L 704 87 H 16 L 1 72 V 16 Z" fill="none" stroke="url(#edge05)" stroke-width="1.2"/>
+  <path d="M20 6 H 700 L 713 19 V 69 L 700 82 H 20 L 7 69 V 19 Z" fill="none" stroke="#A855F7" stroke-opacity="0.08"/>
+
+  <path d="M52 23 L 72 34 V 54 L 52 65 L 32 54 V 34 Z" fill="#080812" stroke="#A855F7" stroke-opacity="0.55"/>
+  <path d="M52 28 L 67 36.5 V 51.5 L 52 60 L 37 51.5 V 36.5 Z" fill="none" stroke="#A855F7" stroke-opacity="0.14"/>
+  <circle cx="52" cy="44" r="1.1" fill="#A855F7" opacity="0.8"/>
+  <text x="52" y="48" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="0" fill="#A855F7">05</text>
+  <text x="52" y="49" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" letter-spacing="0.4" fill="#A855F7">05</text>
+
+  <rect x="92" y="26" width="4" height="36" rx="2" fill="#A855F7" filter="url(#glow05)"/>
+  <rect x="92" y="26" width="4" height="36" rx="2" fill="#A855F7"/>
+  <text x="110" y="53" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="4.1" fill="#E5E7EB">CONNECT</text>
+  <text x="112" y="70" font-family="Consolas, 'Courier New', monospace" font-size="7.5" letter-spacing="2" fill="#6B588D">SYS/05 // READY</text>
+
+  <g font-family="Consolas, 'Courier New', monospace">
+    <text x="688" y="42" text-anchor="end" font-size="8" letter-spacing="1.8" fill="#7C6AA8">// OPEN_CHANNEL</text>
+    <text x="688" y="56" text-anchor="end" font-size="7" letter-spacing="1.6" fill="#4F3E70">SECURE CHANNEL / ENCRYPTED</text>
+    <circle cx="688" cy="68" r="2" fill="#A855F7" opacity="0.8"/>
+    <line x1="650" y1="68" x2="680" y2="68" stroke="#A855F7" stroke-opacity="0.3"/>
+  </g>
+</svg>

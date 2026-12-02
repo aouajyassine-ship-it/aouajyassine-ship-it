@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="48" viewBox="0 0 1200 48" role="img" aria-labelledby="title desc">
+  <title id="title">Secure data link divider</title>
+  <desc id="desc">A dark cyberpunk circuit divider with purple and cyan data lines around a central neon node.</desc>
+  <defs>
+    <linearGradient id="left" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A855F7" stop-opacity="0"/>
+      <stop offset="0.7" stop-color="#A855F7" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#00F5FF" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="right" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00F5FF" stop-opacity="0.9"/>
+      <stop offset="0.3" stop-color="#A855F7" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FF2D95" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#00F5FF" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="48" fill="#080812"/>
+  <line x1="0" y1="0.5" x2="1200" y2="0.5" stroke="#1C1431"/>
+  <line x1="0" y1="47.5" x2="1200" y2="47.5" stroke="#1C1431"/>
+  <line x1="0" y1="24" x2="552" y2="24" stroke="url(#left)" stroke-width="1.1"/>
+  <line x1="648" y1="24" x2="1200" y2="24" stroke="url(#right)" stroke-width="1.1"/>
+  <line x1="0" y1="24" x2="150" y2="24" stroke="url(#glint)" stroke-width="1.5" opacity="0.28"/>
+  <g fill="#665181">
+    <circle cx="120" cy="24" r="1.2" opacity="0.65"/>
+    <circle cx="240" cy="24" r="1.2" opacity="0.45"/>
+    <circle cx="360" cy="24" r="1.2" opacity="0.3"/>
+    <circle cx="840" cy="24" r="1.2" opacity="0.3"/>
+    <circle cx="960" cy="24" r="1.2" opacity="0.45"/>
+    <circle cx="1080" cy="24" r="1.2" opacity="0.65"/>
+  </g>
+  <g stroke="#2A1D43" stroke-width="0.8">
+    <path d="M420 16 V 24 M 780 24 V 32"/>
+  </g>
+  <g>
+    <circle cx="600" cy="24" r="17" fill="#00F5FF" opacity="0.1" filter="url(#glow)"/>
+    <path d="M600 10 L 614 18 V 30 L 600 38 L 586 30 V 18 Z" fill="#0A0814" stroke="#00F5FF" stroke-opacity="0.75"/>
+    <path d="M600 18 L 606 24 L 600 30 L 594 24 Z" fill="#FF2D95" filter="url(#glow)"/>
+    <path d="M600 18 L 606 24 L 600 30 L 594 24 Z" fill="#FF2D95"/>
+  </g>
+  <text x="576" y="28" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="7" letter-spacing="1.7" fill="#5F4E82">DATA_LINK // SECURE</text>
+  <text x="624" y="28" font-family="Consolas, 'Courier New', monospace" font-size="7" letter-spacing="1.7" fill="#5F4E82">PACKET_FLOW // NOMINAL</text>
+</svg>
